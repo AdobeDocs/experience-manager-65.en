@@ -112,7 +112,7 @@ Key highlights of Service Pack 26 include the following:
 * The Sort buttons in the table header of the Sites console List View now meet the WCAG 1.4.11 contrast requirement of 3:1. Previously, the light grey icons showed a ratio of 1.5:1 against the header background. The darker icon color makes the buttons visible to authors with low vision. (SITES-25372)
 * The Assets tab in the Page Editor side rail no longer reloads when focus moves to the Filter field. Previously, tabbing into the empty field triggered a reload, and screen readers announced a loading message each time. The tab now reloads only after you change the filter value and press Enter. (SITES-25377)
 * The selected swatch icon in the Annotation modal now meets the WCAG 1.4.11 contrast requirement of 3:1. Previously, the white check mark showed a ratio as low as 1.58:1 against yellow, orange, and green swatches. The updated icon gives authors with low vision a clear indicator. (SITES-25523)
-* The Components list in the Page Editor side panel no longer takes keyboard focus. Keyboard users select and move components with the controls in the content window, so the side panel list repeated the function. A note under the component filter informs keyboard users where to find the controls. (SITES-40752)
+* The Components list in the Page Editor side panel no longer takes keyboard focus. Keyboard users select and move components with the controls in the content window, so the side panel list repeated the function. A note under the component filter informs keyboard users where to locate the controls. (SITES-40752)
 
 
 #### Admin User Interface{#sites-adminui-6526}
@@ -140,7 +140,7 @@ Key highlights of Service Pack 26 include the following:
 
 * The Edit Content Fragment button appears immediately for each multifield reference in the Content Fragment editor. Previously, the button stayed hidden until authors saved the parent fragment, and it did nothing after they opened the Path Browser. The editor now builds the action list on first render, so authors open referenced fragments without extra steps. (SITES-43733) 
 
-* Chinese, Japanese, and Korean characters no longer display in italics in the Create Content Fragment dialog box placeholder. Previously, the italic style applied to CJK characters under **Assets** > **Files**, which made the text hard to read. The updated styles skip italics for CJK languages. (SITES-43548)
+* Chinese, Japanese, and Korean characters no longer display in italics in the Create Content Fragment dialog box. Previously, the italic style applied to CJK characters under **Assets** > **Files**, which made the text hard to read. The updated styles skip italics for CJK languages. (SITES-43548)
 * The Content Fragment editor validates fields correctly after the Granite UI update. A recent Granite UI change caused a regression, so the editor client libraries no longer matched the new validation behavior. The adapted libraries and tests resolve the mismatch. (SITES-46650)
 
 
@@ -220,7 +220,7 @@ Enhancement: The Preview view in the Headless Admin now passes the selected vari
 
 * Strings on the Health Reports pages under **Tools** > **Operations** now display in the user's language. Previously, messages for Resource Search Path, Maintenance, Replication Queue, Log Errors, Active Bundles, and Request Performance remained in English. Updated i18n resources supply the translations, and a fallback file keeps the strings available. (NPR-44279) 
 
-* The error message "Settings to 'JSON Path' are ignored when the 'Add Manually' option is checked" now displays in the user's language in the **Tools** > **Assets** > **Metadata Schemas** console. Previously, the message remained in English after authors added a dropdown element, selected Add through JSON path, and switched to Add Manually. The updated resources provide the translations. (ASSETS-31575)
+* The error message "Settings to 'JSON Path' are ignored when the 'Add Manually' option is checked" now displays in the user's language in the **Tools** > **Assets** > **Metadata Schemas** console window. Previously, the message remained in English after authors added a dropdown element, selected Add through JSON path, and switched to Add Manually. The updated resources provide the translations. (ASSETS-31575)
 * The "promoted" string in **Assets** > **Manage** tags now displays in the user's language. Previously, the string remained in English when you hovered over a smart tag after you selected Promote. The updated resources supply the translation in all locales. (ASSETS-36070)
 * The Add button label no longer overlaps the button in **Folder Properties** > **Asset Contribution**. Previously, the text collided with the button in the German, Italian, and Brazilian Portuguese interfaces after you created a folder with the "Asset contribution" setting. Updated styles give the longer translated labels enough room. (ASSETS-36746)
 * Column titles in the Assets List View now display horizontally in the Japanese interface. Previously, the titles appeared vertically in List View under **Assets** > **Files**, and in the card view of the content fragment editor. The updated `cq-dam-content` package corrects the text direction.(ASSETS-43105)
@@ -236,7 +236,7 @@ Enhancement: The Preview view in the Headless Admin now passes the selected vari
 * Strings in the User Sync Diagnostics tool under **Tools** > **Operations** > **Diagnosis** now display in the user's language. Previously, the tool showed English text in localized interfaces. The updated `com.adobe.granite.platform.i18n` bundle supplies the translations. (NPR-44481)
 * Configuration flows now show user-friendly error messages in the user's language. Previously, failures in AEM configuration pages produced technical or untranslated text. The updated `com.adobe.granite.ui.content` bundle handles the errors and supplies localized messages. (NPR-44840)
 * The error message that appears when you change properties of a deleted group in **Security** > **Groups** now displays in the user's language. Previously, the message remained in English for localized interfaces. The updated `com.adobe.granite.security.content` bundle supplies the translations. (NPR-44841)
-* The error message "Something went wrong when saving the changes to the group!" now displays in the user's language in the **Security** > **Groups** > **Edit group** console. Previously, the message stayed in English for localized interfaces. The updated `com.adobe.granite.security.content` bundle supplies the translations. (NPR-44842)
+* The error message "Something went wrong when saving the changes to the group!" now displays in the user's language in the **Security** > **Groups** > **Edit group** console window. Previously, the message stayed in English for localized interfaces. The updated `com.adobe.granite.security.content` bundle supplies the translations. (NPR-44842)
 * Chinese, Japanese, and Korean characters no longer display in italics in the Inbox icon error message. Previously, the italic style distorted the characters and made the text harder to read. The updated `com.adobe.granite.ui.coralui3` bundle removes the style for those languages. (NPR-44843)
 * Numbers in **Operations** > **Monitoring** now follow the user's locale format. Previously, the page showed numbers in a fixed format regardless of the interface language. The updated `com.adobe.granite.monitoring.dashboard` bundle applies the correct separators and format. (NPR-44844)
 * The Explain Query tab now shows the "Query Builder Debugger tool." link in the user's language. Previously, the link text was missing in localized interfaces because the string wasn't externalized. The updated `com.adobe.granite.monitoring.dashboard` bundle restores it. (NPR-44845)
@@ -251,7 +251,7 @@ Enhancement: The Preview view in the Headless Admin now passes the selected vari
 * Error messages in the Template Editor Component Policy editor now appear in the user's language. Previously, the messages "Resource {} is not modifiable" and "Unable to create node at" remained in English when authors edited a component policy or created a new one. The updated resources provide translations for all supported locales. (SITES-17475)
 * The Assets tab in the Page Editor now displays a translated string in the Select Components drop-down after you choose Paragraphs from the Images dropdown. Previously, the string "OTHER" appeared in English because the localization resources lacked it. The updated dictionary supplies the translation in all locales. (SITES-21481)
 * Info tooltips in the Page Editor Configure component dialog box no longer show an extra line break. Previously, tooltips for components, such as PDF Viewer and Progress Bar, wrapped awkwardly in several locales. The tooltips now wrap correctly, and word hyphenation works as expected. (SITES-38567)
-* The tooltip "to exit text editor press Esc key" now appears in the user's language in the Text component configure dialog box. Previously, the string displayed in English because the localization resources lacked it. The tooltip now translates in all locales. (SITES-43186)
+* The tooltip "to exit text editor press Esc key" now appears in the user's language in the Text component configuration dialog. Previously, the string displayed in English because the localization resources lacked it. The tooltip now translates in all locales. (SITES-43186)
 * The STRUCTURE label in the Template Editor now appears in the user's language. Previously, the label remained in English when authors opened an Adaptive Form template, because the string was missing from the localization resources. The label now translates in all locales. (SITES-43599)
 
 
@@ -269,7 +269,7 @@ Enhancement: The Preview view in the Headless Admin now passes the selected vari
 
 * Authors can edit pages in Layout mode when parent and child components define different responsive breakpoints. The getResponsiveCssClasses function previously failed with a TypeError on components that omitted the cq:responsive/phone width. The function now falls back to available values and continues rendering. (SITES-46681)
 * Custom crop ratios now load in hybrid inline-editing mode for components with multiple image drop targets. Previously, the Image Editor initialized one generic ipeConfig for all drop targets, so the editor showed only the default ratios and ignored each target's aspectRatios. The editor now reads the configuration for the selected drop target, and the crop applies in both inline and fullscreen views. (SITES-45771)
-* Pressing Backspace in the Rich Text Editor doesn't add extra inline styles to the text. A customer reported that removing a line break after bold text added style="font-size: 0.8125rem; background-color: transparent;" to the bold tag. Testing on the latest service pack failed to reproduce the behavior, so no change was necessary. (SITES-15883)
+* Pressing Backspace in the Rich Text Editor does not add extra inline styles to the text. A customer reported that removing a line break after bold text added style="font-size: 0.8125rem; background-color: transparent;" to the bold tag. Testing on the latest service pack failed to reproduce the behavior, so no change was necessary. (SITES-15883)
 
 
 <!--
@@ -294,7 +294,7 @@ Reverting an asset to an earlier version now refreshes its card thumbnail. A URL
 
 #### Workflow extensions {#sites-workflow-extensions-6526}
 
-View Payload now opens the Touch UI package editor for workflows that Manage Publication starts for multiple pages. Previously, the action opened the deprecated Classic UI package editor, even though authors started the workflow in Touch UI. Authors now inspect the payload without leaving Touch UI. (SITES-40928) 
+View Payload now opens the Touch UI package editor for workflows that Manage Publication starts for multiple pages. Previously, the action opened the deprecated Classic UI package editor, even though authors started the workflow in Touch UI. Authors now inspect the payload within the Touch UI interface. (SITES-40928) 
 
 
 ### [!DNL Assets] {#assets-6526}
@@ -321,7 +321,7 @@ View Payload now opens the Touch UI package editor for workflows that Manage Pub
 * Enhancement: The IBM Content Manager connector now supports IBM Content Manager 8.7, because IBM ended support for versions 8.5 and 8.6. (FORMS-6827)
 * On Windows, the ConvertPDF service no longer hangs when converting certain Portable Document Format (PDF) files to images such as TIFF. (FORMS-25796)
 * Security Assertion Markup Language (SAML) authentication now validates assertion signatures with the certificate from the uploaded identity provider (IdP) metadata. Authentication fails when the IdP certificate changes and the metadata is not updated. (FORMS-24679)
-* After upgrading to AEM Forms Service Pack 6.5.24.0, `server.log` and `error.log` no longer fill with `[XMLSecurity]` WARN messages such as "Secure parser factory creation failed, any XML parser created may be vulnerable to XML-based exploits." The messages appeared several times per second, even on idle servers, and consumed disk space quickly. (FORMS-23717)
+* After upgrading to AEM Forms Service Pack 6.5.24.0, `server.log` and `error.log` no longer fill with `[XMLSecurity]` WARN messages such as "Secure parser factory creation failed, XML parsers are vulnerable to XML-based exploits." The messages appeared several times per second, even on idle servers, and consumed disk space quickly. (FORMS-23717)
 * Components on the JEE side now package Apache POI 5.4.0. Previously, some bundles still included Apache POI 3.17 and 3.9, which security scans flagged after upgrading to AEM Forms Service Pack 6.5.24.0. (FORMS-23678)
 
 #### Forms Designer {#forms-designer-6526}
@@ -381,7 +381,7 @@ Improvement: The Adobe Analytics integration with Adobe Experience Manager Launc
 
 #### Platform{#foundation-platform-6526}
 
-* The Help link in the footer of the AEM login page now opens a working page. Previously, the link pointed to a marketing.adobe.com URL that no longer exists. The footer configuration now uses the [Adobe Experience Manager documentation](https://experienceleague.adobe.com/en/docs/experience-manager) URL. (NPR-44388) 
+* The Help link in the footer of the AEM login page now opens a working page. Previously, the link pointed to a URL that no longer exists. The footer configuration now uses the [Adobe Experience Manager documentation](https://experienceleague.adobe.com/en/docs/experience-manager) URL. (NPR-44388) 
 * Enhancement: A customer request asked for the Microsoft Graph API as an alternative to SMTP when AEM sends email. The ticket resolved as a duplicate, because another ticket already implements the Graph API flow. SMTP with OAuth 2.0 remains available for customers who need to move away from SMTP basic authentication. (GRANITE-57478) 
 
 * The strings in the Effective Permissions dialog now align correctly in **Tools** > **General** > **Configuration** Browser. Previously, one string displayed out of line after you selected a folder, clicked Properties, and clicked Effective Permissions. Updated layout rules restore the alignment. (CQ-4359166)
@@ -402,7 +402,7 @@ The "Select Root Directory" string in the Select i18n Dictionary dialog now disp
 
 #### Translation{#foundation-translation-6526}
 
-The style options for the List component now display in the user's language. Previously, strings such as Block and Grid remained in English in the Styles menu after authors added the List component to an Experience Fragment. The updated resources provide the translations, including the Korean, Simplified Chinese, and Traditional Chinese interfaces. (CQ-4349666)
+The style options for the List component now display in the user's language. Previously, strings such as Block and Grid remained in English in the Styles menu after authors added the List component to an Experience Fragment page. The updated resources provide the translations, including the Korean, Simplified Chinese, and Traditional Chinese interfaces. (CQ-4349666)
 
 <!--
 #### User interface{#foundation-ui-6526}
@@ -424,13 +424,13 @@ Improvement: The Touch UI Page Editor now renders the Content Tree and supports 
 
 >[!IMPORTANT]
 >
-> Adobe recommends that you do not delete or uninstall the [!DNL Experience Manager] 6.5.26.0 package. To roll back if necessary, create a backup of the `crx-repository` before you install the pack. <!-- UPDATE FOR EACH NEW RELEASE -->
+> Adobe suggests that you do not delete or uninstall the [!DNL Experience Manager] 6.5.26.0 package. To roll back if necessary, create a backup of the `crx-repository` before you install the pack. <!-- UPDATE FOR EACH NEW RELEASE -->
 
 <!-- FORMS For instructions to install Service Pack for Experience Manager Forms, see [Experience Manager Forms Service Pack installation instructions](/help/release-notes/aem-forms-current-service-pack-installation-instructions.md). -->
 
 ### Install the Service Pack on [!DNL Experience Manager] 6.5{#install-service-pack}
 
-1. Restart the instance before installation if the instance is in update mode (when the instance was updated from an earlier version). Adobe recommends a restart if the current uptime for an instance is high.
+1. Restart the instance before installation if the instance is in update mode (when the instance was updated from an earlier version). Adobe suggests a restart if the current uptime for an instance is high.
 
 1. Before installing, take a snapshot or a fresh backup of your [!DNL Experience Manager] instance.
 
@@ -444,7 +444,7 @@ Improvement: The Touch UI Page Editor now renders the Content Tree and supports 
 
 >[!NOTE]
 >
->The dialog box on the Package Manager UI sometimes closes during the installation of the Service Pack. Adobe advises that you wait for error logs to stop updating before accessing the deployment. Wait for the specific logs related to the uninstall of the updater bundle before confirming that the installation is successful. This issue occurs in the [!DNL Safari] browser but can occasionally occur in any browser.
+>The dialog box on the Package Manager UI sometimes closes during the installation of the Service Pack. Adobe advises that you wait for error logs to stop updating before accessing the deployment. Wait for the specific logs related to the uninstallation of the updater bundle before confirming that the installation is successful. This issue occurs in the [!DNL Safari] browser but can occasionally occur in any browser.
 
 **Automatic installation**
 
@@ -479,7 +479,7 @@ For instructions to install the Service Pack on Experience Manager Forms, see [E
 
 Customers using GraphQL must install the [Experience Manager Content Fragment with GraphQL Index Package 1.1.1](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/featurepack/cfm-graphql-index-def-1.1.1.zip). 
 
-This lets you add the required index definition based on the features used.
+This enables you to add the required index definition based on the features used.
 
 Failure to install this package results in slow or failed GraphQL queries.
 
@@ -597,7 +597,7 @@ The preferred editors for managing headless content in AEM are now:
 * Users can rename a folder in [!DNL Assets] and publish a nested folder to [!DNL Brand Portal]. However, the title of the folder is not updated in [!DNL Brand Portal] until the root folder is republished.
 
 * The following errors and warning messages appear during installation of [!DNL Experience Manager] 6.5.x.x:
-  * "When the Adobe Target integration is configured in [!DNL Experience Manager] using the Target Standard API (IMS authentication), then exporting Experience Fragments to Target results in wrong offer types getting created. Instead of type "Experience Fragment"/source "Adobe Experience Manager," Target creates several offers with type "HTML"/source "Adobe Target Classic."
+  * "When the Adobe Target integration is configured in [!DNL Experience Manager] using the Target Standard API (IMS authentication), then exporting Experience Fragments to Target results in incorrect offer types getting created. Instead of type "Experience Fragment"/source "Adobe Experience Manager," Target creates several offers with type "HTML"/source "Adobe Target Legacy."
   * `com.adobe.granite.maintenance.impl.TaskScheduler`: No maintenance windows found at `granite/operations/maintenance`.
   * Adaptive Form server-side validation fails when aggregate functions such as SUM, MAX, and MIN are used (CQ-4274424).
   * `com.adobe.granite.maintenance.impl.TaskScheduler` : No maintenance windows found at `granite/operations/maintenance`.
@@ -640,14 +640,14 @@ The preferred editors for managing headless content in AEM are now:
 
 * **WebLogic URL-to-PDF conversion failure.** On WebLogic, HTML-to-PDF conversion with URL input through the administration UI or API fails in AEM Forms JEE 6.5.26.0 (Service Pack 26), as reported on patch 135. The error is `ALC-PDG-052-018: Connection to host cannot be resolved (URL does not exist).` Conversion with binary HTML input is unaffected.
 
-  The error is caused by an incompatibility between the URL reachability check and WebLogic's HTTPS connection handler. It does not necessarily mean that the URL is invalid. Do not change a valid URL solely because this error appears.
+  An incompatibility between the URL reachability check and WebLogic's HTTPS connection handler causes the error. It does not necessarily mean that the URL is invalid. Do not change a valid URL solely because this error appears.
 
   The fix for WebLogic URL-to-PDF conversion is not included in patch 136 and requires a separate hotfix.
   
 
-* On IBM WebSphere, loading a Web Services Description Language (WSDL) file through the Invoke Web Service activity in AEM Forms Workbench can fail with AEM Forms JEE 6.5.26.0 (Service Pack 26), as reported on patch 135. The same operation works on JBoss. (FORMS-29972)
+* On IBM WebSphere, loading a WSDL file through the Invoke Web Service activity in AEM Forms Workbench can fail with AEM Forms JEE 6.5.26.0 (Service Pack 26), as reported on patch 135. The same operation works on JBoss. (FORMS-29972)
 
-  **Workaround:** Add a Java Virtual Machine (JVM) argument on the WebSphere application server that hosts AEM Forms JEE. This is a server-side setting, not a Workbench client setting.
+  **Workaround:** Add a Java Virtual Machine (JVM) argument on the WebSphere application server that hosts AEM Forms JEE. This setting is server-side, not a Workbench client setting.
 
   1. Open the JVM configuration for the WebSphere application server that hosts AEM Forms JEE.
   1. Add the following argument to the server JVM arguments. Keep the existing arguments.
