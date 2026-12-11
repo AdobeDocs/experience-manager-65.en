@@ -24,15 +24,15 @@ role_v2:
 ---
 # Adobe Experience Manager 6.5 Forms Hotfixes{#aem-form-hotfix}
 
-This article lists the critical fixes implemented to address known issues, improve system stability, and enhance overall performance of AEM Forms.  
+This article lists the critical fixes implemented to resolve known issues, improve system stability, and enhance performance of AEM Forms.  
 
 This article applies to AEM 6.5 Forms (non-LTS). For AEM 6.5 LTS deployments, see [Adobe Experience Manager Forms 6.5 LTS Hotfixes](https://experienceleague.adobe.com/en/docs/experience-manager-65-lts/content/forms/adobe-experience-manager-forms-65-lts-hotfixes).
 
 >[!NOTE]
 >
-> The hotfixes are designed to be cumulative, encompassing all preceding fixes. When you apply the latest hotfix to a release, it not only addresses the most recent issue but also incorporates all prior bug fixes and enhancements.
+> The hotfixes are cumulative, encompassing all preceding fixes. When you apply the latest hotfix to a release, it not only addresses the most recent issue but also incorporates all prior bug fixes and enhancements.
 >
-> Because the hotfix is cumulative, applying it while on an earlier Service Pack brings your deployment up to date with all fixes released up to and including the Service Pack the hotfix is built on, not only the issues listed for that hotfix.
+> The hotfix is cumulative. Applying it updates your deployment with all fixes released up to and including the Service Pack the hotfix is built on.
 
 ## Hotfixes for AEM Forms {#hotfix-for-aem-forms}
 
@@ -384,11 +384,11 @@ This article applies to AEM 6.5 Forms (non-LTS). For AEM 6.5 LTS deployments, se
 Perform the following steps to download and install the Hotfix:
 
   1. Download [Hotfix](#hotfix-for-adaptive-forms) from the Software Distribution link.
-  1. Extract the Hotfix archive file so you can obtain an Experience Manager package (.zip) and bundle (.jar) files.
-  1. Upload and install the package (.zip) via the [Package Manager](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager.html?lang=es#accessing).
-  1. Open the configuration manager bundles `https://server:host/system/console/bundles`, upload, and install the bundle (.jar). The hotfix is installed. 
+  1. To obtain Experience Manager package (.zip) and bundle (.jar) files, extract the Hotfix archive file.
+  1. Upload and install the package (.zip) using the [Package Manager](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager.html?lang=es#accessing).
+  1. Navigate to the configuration manager bundles at `https://server:host/system/console/bundles`, and upload and install the bundle (.jar). The hotfix is installed. 
 
-## Install an JEE patch {#download-install-jee-patch}
+## Install a JEE patch {#download-install-jee-patch}
 
 For instructions to install a JEE patch, see the [AEM Forms JEE Patch Installer documentation](/help/release-notes/jee-patch-installer-65.md).
 
