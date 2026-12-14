@@ -66,7 +66,9 @@ Key highlights of Service Pack 26 include the following:
 >
 > For those on classic AEM 6.5, Service Pack 26 provides continuity, while support and maintenance continue through the AEM 6.5 LTS workstream. Standard (February 2027) and extended (February 2028) support cover Service Pack 26, which receives only security fixes.
 >
->Adobe offers resources to help you transition to AEM 6.5 LTS or AEM as a Cloud Service and use the latest AI innovations to increase productivity and optimize for new audiences. 
+>Adobe offers resources to help you transition to AEM 6.5 LTS or AEM as a Cloud Service and use the latest AI innovations to increase productivity and optimize for new audiences.
+>
+>See also [Frequently asked questions about AEM 6.5 LTS](https://experienceleague.adobe.com/en/docs/experience-manager-65-lts/content/release-notes/faq).
 
 <!-- UPDATE FOR EACH NEW RELEASE -->
 
