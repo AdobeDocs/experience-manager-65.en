@@ -38,7 +38,7 @@ The AEM 6.5 Forms JEE patch installer includes all fixed issues for all componen
 
 * AEM 6.5 Forms
 
-## Installing and configuring the patch {#installing-and-configuring-the-patch}
+## Install and configure the patch {#installing-and-configuring-the-patch}
 
 1. Take a backup of the &lt;*AEM_forms_root*&gt;/deploy folder. It is required if you decide to uninstall the quick fix.
 1. Stop your application server.
@@ -100,7 +100,7 @@ If you have SAML authentication configured and facing issues with large IDP meta
 >
 > It is recommended to use the 'Ctrl + C' command to restart the SDK. Restarting the AEM SDK using alternative methods, for example, stopping Java processes, may lead to inconsistencies in the AEM development environment.
 
-## Impacted Modules {#impacted-modules}
+## Impacted modules {#impacted-modules}
 
 * Document Services  
 * Document Security
