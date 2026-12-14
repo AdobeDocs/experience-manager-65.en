@@ -59,7 +59,7 @@ The AEM 6.5 Forms JEE patch installer includes all fixed issues for all componen
    This launches an install wizard that guides you through the installation.
 
 1. On the Introduction panel, click **[!UICONTROL Next]**.
-1. On the **Choose Install Folder** screen, verify that the default location displayed is correct for your existing installation, or click **[!UICONTROL Browse]** to select the alternate folder where AEM forms is installed, and click **[!UICONTROL Next]**.
+1. On the **Choose Install Folder** screen, verify that the default location displayed is correct for your existing installation, or click **[!UICONTROL Browse]** to select the alternate folder where AEM Forms is installed, and click **[!UICONTROL Next]**.
 1. Read the Quick Fix Patch Summary information and click **[!UICONTROL Next]**.
 1. Read the Pre-Installation Summary information and click **[!UICONTROL Install]**.
 1. When the installation is complete, click **[!UICONTROL Next]** to apply the quick fix updates to your installed files.  
@@ -76,9 +76,9 @@ The AEM 6.5 Forms JEE patch installer includes all fixed issues for all componen
 
 1. **[For Unix-based only]:** 
     
-   * The **Start Configuration Manager** check box is selected by default. Click **[!UICONTROL Done]** to run the Configuration Manager instantly or to run **Configuration Manager** later, deselect the **Start Configuration Manager** option before you click **[!UICONTROL Done]**. You can start **Configuration Manager** later using the appropriate script in the `[AEM_forms_root]/configurationManager/bin` directory.
+   * The system selects the **Start Configuration Manager** check box by default. Click **[!UICONTROL Done]** to run the Configuration Manager instantly or to run **Configuration Manager** later, deselect the **Start Configuration Manager** option before you click **[!UICONTROL Done]**. You can start **Configuration Manager** later using the appropriate script in the `[AEM_forms_root]/configurationManager/bin` directory.
   
-1. Depending on your application server, choose one of the following documents and follow the instructions in the *Configuring and Deploying AEM forms* section.
+1. Depending on your application server, choose one of the following documents and follow the instructions in the *Configuring and Deploying AEM Forms* section.
 
     * [Installing and Deploying AEM forms for JBoss&reg;](https://www.adobe.com/go/learn_aemforms_installJBoss_65)
     * [Installing and Deploying AEM forms for WebSphere&reg;](https://www.adobe.com/go/learn_aemforms_installWebSphere_65)
@@ -89,7 +89,7 @@ The AEM 6.5 Forms JEE patch installer includes all fixed issues for all componen
 
 ### SAML configurations {#saml-configurations}
 
-If you have SAML authentication configured and facing issues with large IDP metadata, do the following after installing the patch:
+If you have SAML authentication configured and are experiencing issues with large IDP metadata, do the following after installing the patch:
 
 1. Set the following system property in your application server:  
    `um.saml.enable.large.xml=true`
@@ -98,7 +98,7 @@ If you have SAML authentication configured and facing issues with large IDP meta
 
 >[!NOTE]
 >
-> It is recommended to use the 'Ctrl + C' command to restart the SDK. Restarting the AEM SDK using alternative methods, for example, stopping Java processes, may lead to inconsistencies in the AEM development environment.
+> It is recommended to use the 'Ctrl + C' keyboard shortcut to stop the SDK. Restarting the AEM SDK using alternative methods, for example, stopping Java processes, causes inconsistencies in the AEM development environment.
 
 ## Impacted modules {#impacted-modules}
 
