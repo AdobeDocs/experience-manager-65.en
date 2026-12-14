@@ -24,9 +24,9 @@ role_v2:
 ---
 # Touch UI feature status {#touch-ui-feature-status}
 
-Adobe Experience Manager (AEM) 6.4 onwards [Classic UI is deprecated](../release-notes/deprecated-removed-features.md). Adobe is not making any more enhancements to the Classic UI and users are encouraged to use the powerful new features available in the touch-enabled UI.
+Adobe Experience Manager (AEM) 6.4 onwards [Classic UI is deprecated](../release-notes/deprecated-removed-features.md). Adobe is not making any more enhancements to the Classic UI and users are encouraged to use the new features available in the touch-enabled UI.
 
-Starting with version 6.0, AEM introduced a new user interface referred as the "touch-enabled UI" (called "Touch UI") that is aligned to the [!DNL Adobe Experience Cloud] and to the overall Adobe user interface guidelines. With near feature parity reached, this has become the standard UI in AEM with the legacy, desktop-oriented interface referred to as "classic UI".
+Starting with version 6.0, AEM introduced a new user interface referred to as the "touch-enabled UI" (called "Touch UI") that is aligned to the [!DNL Adobe Experience Cloud] and to the overall Adobe user interface guidelines. With near feature parity reached, this UI has become the standard UI in AEM with the legacy, desktop-oriented interface referred to as "classic UI."
 
 While most capabilities are present in the touch-enabled UI, there are features that are not yet complete and will be added in future releases.
 
@@ -40,7 +40,7 @@ For recommendations for customers that upgrade to AEM 6.5, see [User interface r
 
 >[!NOTE]
 >
->This list strives to be complete, but is not exhaustive.
+>This list is intended to be complete, but is not exhaustive.
 
 ## Legend {#legend}
 
@@ -48,11 +48,11 @@ For recommendations for customers that upgrade to AEM 6.5, see [User interface r
 * **Mostly**: The feature is mostly available in the touch-enabled UI.
 * **Missing**: The feature is not present in the touch-enabled UI, the classic UI has to be used to do this action.
 * **Replaced**: The feature was replaced with a new implementation that works differently.
-* **Removed**: The feature no longer exists in the touch-enabled UI and will not be replaced.
+* **Removed**: The feature no longer exists in the touch-enabled UI and is not replaced.
 
 ## Feature status: Sites admin {#feature-status-sites-admin}
 
-This is a list of capabilities the classic UI Site Admin (`/siteadmin`) has and the status in the touch-enabled UI (`/sites.html`).
+This list is a summary of capabilities the classic UI Site Admin (`/siteadmin`) has and the status in the touch-enabled UI (`/sites.html`).
 
 |Feature|Status|Comment|
 |--- |--- |--- |
@@ -90,7 +90,7 @@ This is a list of capabilities the classic UI Site Admin (`/siteadmin`) has and 
 
 ## Feature status: page editor {#feature-status-page-editor}
 
-This is a list of capabilities the classic UI Page Editor (`/cf#`) has and the status in the touch-enabled (`/editor.html`).
+This list is a summary of capabilities the classic UI Page Editor (`/cf#`) has and the status in the touch-enabled UI (`/editor.html`).
 
 |Feature|Status|Comment|
 |--- |--- |--- |
@@ -137,11 +137,11 @@ This is a list of capabilities the classic UI Page Editor (`/cf#`) has and the s
 
 ## Feature status: text, table, and image editor {#feature-status-text-table-and-image-editors}
 
-This is a list of capabilities the classic UI text, table, and image editor have and the status in the touch-enabled UI.
+This list is a summary of capabilities the classic UI text, table, and image editor have and the status in the touch-enabled UI.
 
-|Feature|Status|Comment|
-|--- |--- |--- |
-|Rich Text Editor|Complete|Usable in-place, in dialog, and in full screen.|
+| Feature | Status | Comment |
+| --- | --- | --- |
+|Rich Text Editor|Complete|Usable in-place, in dialog box, and in full screen.|
 |Enable/disable RTE Plug-ins|Complete|It can be done using the [Template Editor](/help/sites-authoring/templates.md).|
 |Use RTE for Plain-text|Complete||
 |RTE Plug-in: Links and anchor|Complete||
@@ -173,7 +173,7 @@ This is a list of capabilities the classic UI text, table, and image editor have
 
 ## Feature status: tools {#feature-status-tools}
 
-This is a list of various tools that the classic UI has and the status in the touch-enabled UI.
+This list is a summary of various tools that the classic UI includes and the status in the touch-enabled UI.
 
 |Feature|Status|Comment|
 |--- |--- |--- |
