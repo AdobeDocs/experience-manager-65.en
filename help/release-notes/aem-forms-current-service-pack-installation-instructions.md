@@ -1,6 +1,6 @@
 ---
-title: AEM Forms Patch Installation Instructions for AEM Forms
-description: AEM Forms service pack Installation Instructions for OSGi and JEE environment
+title: AEM Forms Patch Installation Instructions
+description: AEM Forms service pack Installation Instructions for OSGi and JEE environment.
 solution: Experience Manager
 feature: Release Information
 role: User,Admin,Developer
@@ -22,15 +22,16 @@ role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
 ---
-# AEM 6.5 Forms Service Pack Installation Instructions {#aem-form-patch-installation-instructions}
+# AEM Forms patch installation instructions {#aem-forms-patch-installation-instructions}
+
 
 ## Release information
 
-| Product   | Adobe Experience Manager 6.5 Forms  |
-|---|---|
-| Version  |  6.5.25.0|
-| Type  |  Service Pack release |
-| Date  |  10 June 2026 |
+| Product | Adobe Experience Manager 6.5 Forms |
+| --- | --- |
+| Version | 6.5.25.0|
+| Type | Service Pack release |
+| Date | 10 June 2026 |
 | Download URL | [Latest AEM Forms Releases](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html) |
 
 >[!NOTE]
@@ -117,12 +118,12 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
       This launches an install wizard that guides you through the installation.
 
-   1.  On the Introduction panel, click **[!UICONTROL Next]**.
-   1.  On the **Choose Install Folder** screen, verify that the default location displayed is correct for your existing installation, or click **[!UICONTROL Browse]** to select the alternate folder where AEM Forms is installed, and click **[!UICONTROL Next]**.
-   1.  Read the Service Pack summary information and click **[!UICONTROL Next]**.
-   1.  Read the Pre-Installation Summary information and click **[!UICONTROL Install]**.
-   1.  When the installation is complete, click **[!UICONTROL Next]** to apply the quick fix updates to your installed files.
-   1.  **[For Windows only]:** Do one of the following steps:
+   1. On the Introduction panel, click **[!UICONTROL Next]**.
+   1. On the **Choose Install Folder** screen, verify that the default location displayed is correct for your existing installation, or click **[!UICONTROL Browse]** to select the alternate folder where AEM Forms is installed, and click **[!UICONTROL Next]**.
+   1. Read the Service Pack summary information and click **[!UICONTROL Next]**.
+   1. Read the Pre-Installation Summary information and click **[!UICONTROL Install]**.
+   1. When the installation is complete, click **[!UICONTROL Next]** to apply the quick fix updates to your installed files.
+   1. **For Windows only:** Do one of the following steps:
    
          * Either deselect the **Start Configuration Manager** option before you click **[!UICONTROL Done]**. Run **Configuration Manager** by using the **ConfigurationManager.bat** file in `[aem-forms root]\configurationManager\bin`. 
 
@@ -132,9 +133,9 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
             >
             >* Updating or replacing the **ConfigurationManager.bat** file helps you to avoid updating the .lax files manually.
 
-1. **[For Unix-based only]:** The system selects the **Start Configuration Manager** check box by default. Click **[!UICONTROL Done]** to run the Configuration Manager instantly or to run **Configuration Manager** later, deselect the **Start Configuration Manager** option before you click **[!UICONTROL Done]**. You can start **Configuration Manager** later using the appropriate script in the `[AEM_forms_root]/configurationManager/bin` directory.
+   1. **For Unix-based only:** The system selects the **Start Configuration Manager** check box by default. Click **[!UICONTROL Done]** to run the Configuration Manager instantly or to run **Configuration Manager** later, deselect the **Start Configuration Manager** option before you click **[!UICONTROL Done]**. You can start **Configuration Manager** later using the appropriate script in the `[AEM_forms_root]/configurationManager/bin` directory.
   
-1. Depending on your application server, choose one of the following documents and follow the instructions in the *Configuring and Deploying AEM Forms* section.
+   1. Depending on your application server, choose one of the following documents and follow the instructions in the *Configuring and Deploying AEM Forms* section.
 
       * [Installing and Deploying AEM forms for JBoss&reg;](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-jboss.pdf)
       * [Installing and Deploying AEM forms for WebSphere&reg;](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-websphere.pdf)
@@ -186,11 +187,11 @@ On WebLogic with AEM Forms on JEE Service Pack 26 patch 136, the Configuration M
 
 +++6. Install AEM Service Pack
 
-   1.  Restart the instance before installation if the instance is in update mode (when the instance was updated from an earlier version). Adobe recommends a restart if the current uptime for an instance is high.
-   1.  Before installing, take a snapshot or a fresh backup of your [!DNL Experience Manager] instance.
-   1.  Download the service pack from [Software Distribution](https://experienceleague.adobe.com/en/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases). <!-- UPDATE FOR EACH NEW RELEASE -->
-   1.  Open Package Manager, then select **[!UICONTROL Upload Package]** to upload the package. To learn more, see [Package Manager](/help/sites-administering/package-manager.md).
-   1.  Select the package, then select **[!UICONTROL Install]**.
+   1. Restart the instance before installation if the instance is in update mode (when the instance was updated from an earlier version). Adobe recommends a restart if the current uptime for an instance is high.
+   1. Before installing, take a snapshot or a fresh backup of your [!DNL Experience Manager] instance.
+   1. Download the service pack from [Software Distribution](https://experienceleague.adobe.com/en/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases). <!-- UPDATE FOR EACH NEW RELEASE -->
+   1. Open Package Manager, then select **[!UICONTROL Upload Package]** to upload the package. To learn more, see [Package Manager](/help/sites-administering/package-manager.md).
+   1. Select the package, then select **[!UICONTROL Install]**.
 
    **Automatic installation**
    
@@ -261,11 +262,11 @@ On WebLogic with AEM Forms on JEE Service Pack 26 patch 136, the Configuration M
 
 +++4. Install AEM Service Pack
 
-   1.  Restart the instance before installation if the instance is in update mode (when the instance was updated from an earlier version). Adobe recommends a restart if the current uptime for an instance is high.
-   1.  Before installing, take a snapshot or a fresh backup of your [!DNL Experience Manager] instance.
-   1.  Download the service pack from [Software Distribution](https://experienceleague.adobe.com/en/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases). <!-- UPDATE FOR EACH NEW RELEASE -->
-   1.  Open Package Manager, then select **[!UICONTROL Upload Package]** to upload the package. To learn more, see [Package Manager](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager).
-   1.  Select the package, then select **[!UICONTROL Install]**.
+   1. Restart the instance before installation if the instance is in update mode (when the instance was updated from an earlier version). Adobe recommends a restart if the current uptime for an instance is high.
+   1. Before installing, take a snapshot or a fresh backup of your [!DNL Experience Manager] instance.
+   1. Download the service pack from [Software Distribution](https://experienceleague.adobe.com/en/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases). <!-- UPDATE FOR EACH NEW RELEASE -->
+   1. Open Package Manager, then select **[!UICONTROL Upload Package]** to upload the package. To learn more, see [Package Manager](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager).
+   1. Select the package, then select **[!UICONTROL Install]**.
  
    **Automatic installation**
 
@@ -299,7 +300,7 @@ On WebLogic with AEM Forms on JEE Service Pack 26 patch 136, the Configuration M
 
 +++
 
-## Troubleshooting
+## Troubleshoot
 
 * If **Dialog on Package Manager UI** exits during the installation of the service pack, to access the deployment, wait for error logs to stabilize. Wait for the specific logs related to the uninstall of the updater bundle before confirming that the installations are successful. Typically, this issue occurs in Safari browser but can intermittently occur on any browser.
 

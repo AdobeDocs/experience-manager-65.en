@@ -22,7 +22,7 @@ role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
 ---
-# Touch UI Feature Status {#touch-ui-feature-status}
+# Touch UI feature status {#touch-ui-feature-status}
 
 Adobe Experience Manager (AEM) 6.4 onwards [Classic UI is deprecated](../release-notes/deprecated-removed-features.md). Adobe is not making any more enhancements to the Classic UI and users are encouraged to use the powerful new features available in the touch-enabled UI.
 
@@ -50,7 +50,7 @@ For recommendations for customers that upgrade to AEM 6.5, see [User interface r
 * **Replaced**: The feature was replaced with a new implementation that works differently.
 * **Removed**: The feature no longer exists in the touch-enabled UI and will not be replaced.
 
-## Feature Status: Sites Admin {#feature-status-sites-admin}
+## Feature status: Sites admin {#feature-status-sites-admin}
 
 This is a list of capabilities the classic UI Site Admin (`/siteadmin`) has and the status in the touch-enabled UI (`/sites.html`).
 
@@ -88,7 +88,7 @@ This is a list of capabilities the classic UI Site Admin (`/siteadmin`) has and 
 |Notification inbox (JCR events)|Missing|Use Classic UI. Replaced with a different implementation in the future.|
 |References|Complete|Display of incoming page links added to AEM 6.5. Only direct links to the page are shown for performance reasons.|
 
-## Feature Status: Page Editor {#feature-status-page-editor}
+## Feature status: page editor {#feature-status-page-editor}
 
 This is a list of capabilities the classic UI Page Editor (`/cf#`) has and the status in the touch-enabled (`/editor.html`).
 
@@ -135,9 +135,9 @@ This is a list of capabilities the classic UI Page Editor (`/cf#`) has and the s
 |Drag content into component placeholder|Complete||
 |Drag content directly into parsys placeholder with component auto-creation|Complete||
 
-## Feature Status: Text, Table, and Image Editors {#feature-status-text-table-and-image-editors}
+## Feature status: text, table, and image editor {#feature-status-text-table-and-image-editors}
 
-This is a list of capabilities the classic UI Text, Table, and Image Editor have and the status in the touch-enabled UI.
+This is a list of capabilities the classic UI text, table, and image editor have and the status in the touch-enabled UI.
 
 |Feature|Status|Comment|
 |--- |--- |--- |
@@ -171,7 +171,7 @@ This is a list of capabilities the classic UI Text, Table, and Image Editor have
 |IPE Plug-in: Rotate|Complete||
 |IPE Plug-in: Zoom|Complete||
 
-## Feature Status: Tools {#feature-status-tools}
+## Feature status: tools {#feature-status-tools}
 
 This is a list of various tools that the classic UI has and the status in the touch-enabled UI.
 
